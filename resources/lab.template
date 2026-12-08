@@ -34,7 +34,7 @@ Resources:
           Ref: ProjectName
         ParsedStackId:
           !Select [2, !Split ['/', !Ref AWS::StackId]]
-      TemplateURL: https://dsoaws.s3.amazonaws.com/cfn_templates_genai_dsoaws_workshop/iam.yaml
+      TemplateURL: REDACTED-RETIRED-S3-LOCATION
   S3:
     Type: AWS::CloudFormation::Stack
     Properties:
@@ -43,7 +43,7 @@ Resources:
           Ref: ProjectName
         ParsedStackId:
           !Select [2, !Split ['/', !Ref AWS::StackId]]
-      TemplateURL: https://dsoaws.s3.amazonaws.com/cfn_templates_genai_dsoaws_workshop/s3.yaml
+      TemplateURL: REDACTED-RETIRED-S3-LOCATION
   VPC:
     Type: AWS::CloudFormation::Stack
     Properties:
@@ -58,7 +58,7 @@ Resources:
           Ref: NATGatewaySubnetCIDR
         SageMakerStudioSubnetCIDR:
           Ref: SageMakerStudioSubnetCIDR
-      TemplateURL: https://dsoaws.s3.amazonaws.com/cfn_templates_genai_dsoaws_workshop/vpc-no-endpoints.yaml
+      TemplateURL: REDACTED-RETIRED-S3-LOCATION
   SageMakerStudio:
     Type: AWS::CloudFormation::Stack
     Properties:
@@ -87,7 +87,7 @@ Resources:
           Fn::GetAtt:
           - IAM
           - Outputs.ExecutionRoleArn
-      TemplateURL: https://dsoaws.s3.amazonaws.com/cfn_templates_genai_dsoaws_workshop/sagemaker-studio-genai-ml-m5-2xlarge.yaml
+      TemplateURL: REDACTED-RETIRED-S3-LOCATION
 Outputs:
   VPCId:
     Description: The ID of VPC where SageMaker Studio will reside
