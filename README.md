@@ -1,3 +1,7 @@
+> [!WARNING]
+> **This sample has been retired and is no longer maintained. Do not deploy it.**
+> The Amazon S3 locations it used for CloudFormation templates, datasets, and model checkpoints are no longer available, and all references to them have been removed. The CloudFormation template and notebooks will not run as written. This repository is kept read-only for reference.
+
 # Generative AI and Data Science on AWS
 
 ## Description
@@ -6,7 +10,7 @@ This workshop shows AWS users how to use Amazon SageMaker and other associated s
 
 Distributed data processing
 ---------------------------
-In this workflow, we will use the [Amazon Customer Reviews Dataset](https://s3.amazonaws.com/dsoaws/amazon-reviews-pds/readme.html) for labs related to data processing as it contains a very large corpus of ~150 million customer reviews. This is useful for showcasing SageMaker's distributed processing abilities which can be extended to many large datasets. 
+In this workflow, we will use the Amazon Customer Reviews Dataset for labs related to data processing as it contains a very large corpus of ~150 million customer reviews. This is useful for showcasing SageMaker's distributed processing abilities which can be extended to many large datasets. 
 
 Fine-tuning FLAN-T5 for summarizing conversation dialog 
 -------------------------------------------------------
